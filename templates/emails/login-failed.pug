@@ -1,0 +1,17 @@
+doctype html
+html
+  head
+    meta(charset='UTF-8')
+    title Failed Login Attempt
+  body(style='font-family: Arial, sans-serif; color: #222; line-height: 1.5;')
+    h2(style='margin-bottom: 8px;') Failed Login Attempt Detected
+    p Hi #{name || 'User'},
+    p We blocked a failed login attempt for your account.
+    p
+      strong Time:
+      |  #{timestamp}
+    if reason
+      p
+        strong Reason:
+        |  #{reason}
+    p If this was not you, please reset your password immediately.

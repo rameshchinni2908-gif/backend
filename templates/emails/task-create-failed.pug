@@ -1,0 +1,17 @@
+doctype html
+html
+  head
+    meta(charset='UTF-8')
+    title Task Creation Failed
+  body(style='font-family: Arial, sans-serif; color: #222; line-height: 1.5;')
+    h2(style='margin-bottom: 8px;') Task Creation Failed
+    p Hi #{name || 'User'},
+    p Your task could not be created.
+    p
+      strong Time:
+      |  #{timestamp}
+    if errorMessage
+      p
+        strong Error:
+        |  #{errorMessage}
+    p Please try again. If this continues, contact support.
